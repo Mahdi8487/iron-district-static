@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d0d0d" />
+    <meta name="description" content="آیرون دیستریکت، باشگاه تخصصی تمرینات قدرتی، آمادگی جسمانی و تمرینات ترکیبی." />
+    <title>آیرون دیستریکت — باشگاه تخصصی تمرین</title>
+    <link rel="icon" href="favicon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+  </head>
+  <body>
+    <div id="top" class="overflow-x-clip bg-night text-paper">
+      <a href="#main" class="fixed start-4 top-4 z-50 -translate-y-24 bg-lime p-4 text-black focus:translate-y-0">رفتن به محتوای اصلی</a>
+      <header class="sticky top-0 z-10 border-b border-white/10 bg-night/95 backdrop-blur-xl">
+        <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-16 flex h-[72px] items-center justify-between gap-4 lg:h-20">
+          <a href="index.html" dir="ltr" class="inline-flex min-h-12 w-fit items-center gap-2.5" aria-label="صفحهٔ اصلی آیرون دیستریکت"
+            ><svg aria-hidden="true" viewBox="0 0 41 36" width="38" height="34" class="shrink-0 text-lime">
+              <path fill="currentColor" d="M12 3h8L8 33H0L12 3Zm11 0h8L19 33h-8L23 3Zm11 0h7L29 33h-7L34 3Z"></path></svg
+            ><span lang="en" class="font-brand text-[25px] leading-none uppercase"
+              >Iron<span class="ml-1">District</span><span class="text-lime">.</span></span
+            ></a
+          >
+          <nav aria-label="منوی اصلی" class="hidden items-center gap-5 lg:flex xl:gap-8">
+            <a
+              href="index.html"
+              aria-current="page"
+              class="text-sm font-semibold flex min-h-12 items-center whitespace-nowrap text-[#d1d1cf] transition-colors hover:text-lime aria-[current=page]:text-lime"
+              >صفحه اصلی</a
+            ><a
+              href="about.html"
+              class="text-sm font-semibold flex min-h-12 items-center whitespace-nowrap text-[#d1d1cf] transition-colors hover:text-lime aria-[current=page]:text-lime"
+              >درباره باشگاه</a
+            ><a
+              href="programs.html"
+              class="text-sm font-semibold flex min-h-12 items-center whitespace-nowrap text-[#d1d1cf] transition-colors hover:text-lime aria-[current=page]:text-lime"
+              >برنامه‌های تمرینی</a
+            ><a
+              href="coaches.html"
+              class="text-sm font-semibold flex min-h-12 items-center whitespace-nowrap text-[#d1d1cf] transition-colors hover:text-lime aria-[current=page]:text-lime"
+              >مربیان</a
+            ><a
+              href="membership.html"
+              class="text-sm font-semibold flex min-h-12 items-center whitespace-nowrap text-[#d1d1cf] transition-colors hover:text-lime aria-[current=page]:text-lime"
+              >تعرفه عضویت</a
+            ><a
+              href="contact.html"
+              class="text-sm font-semibold flex min-h-12 items-center whitespace-nowrap text-[#d1d1cf] transition-colors hover:text-lime aria-[current=page]:text-lime"
+              >تماس با ما</a
+            >
+          </nav>
+          <a
+            href="register.html"
+            class="inline-flex min-h-12 items-center justify-center gap-4 border px-5 py-3 text-sm font-bold transition-colors sm:px-6 hidden border-lime text-lime hover:bg-lime hover:text-black lg:inline-flex"
+            >ثبت‌نام
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+              <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></a
+          ><button
+            type="button"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            class="inline-flex min-h-12 items-center justify-center gap-4 border px-5 py-3 text-sm font-bold transition-colors sm:px-6 cursor-pointer border-white/30 !px-3 text-paper hover:border-lime lg:hidden"
+          >
+            منو
+          </button>
+        </div>
+        <nav
+          id="mobile-menu"
+          aria-label="منوی موبایل"
+          hidden=""
+          class="mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-16 absolute top-full start-0 w-full border-b border-white/20 bg-night py-4 lg:hidden"
+        >
+          <a href="index.html" class="text-sm font-semibold flex min-h-12 items-center hover:text-lime"
+            >صفحه اصلی
+            <span class="ms-auto"
+              ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></span></a
+          ><a href="about.html" class="text-sm font-semibold flex min-h-12 items-center hover:text-lime"
+            >درباره باشگاه
+            <span class="ms-auto"
+              ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></span></a
+          ><a href="programs.html" class="text-sm font-semibold flex min-h-12 items-center hover:text-lime"
+            >برنامه‌های تمرینی
+            <span class="ms-auto"
+              ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></span></a
+          ><a href="coaches.html" class="text-sm font-semibold flex min-h-12 items-center hover:text-lime"
+            >مربیان
+            <span class="ms-auto"
+              ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></span></a
+          ><a href="membership.html" class="text-sm font-semibold flex min-h-12 items-center hover:text-lime"
+            >تعرفه عضویت
+            <span class="ms-auto"
+              ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></span></a
+          ><a href="contact.html" class="text-sm font-semibold flex min-h-12 items-center hover:text-lime"
+            >تماس با ما
+            <span class="ms-auto"
+              ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></span></a
+          ><a
+            href="register.html"
+            class="inline-flex min-h-12 items-center justify-center gap-4 border px-5 py-3 text-sm font-bold transition-colors sm:px-6 border-lime bg-lime text-black hover:border-white hover:bg-white mt-2"
+            >ثبت‌نام
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+              <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg
+          ></a>
+        </nav>
+      </header>
+      <main id="main" tabindex="-1">
+        <section
+          aria-labelledby="hero-title"
+          class="relative isolate min-h-[680px] overflow-hidden bg-[#080808] lg:min-h-[656px]"
+          id="hero"
+        >
+          <div class="absolute inset-0 -z-30">
+            <div aria-hidden="true" class="absolute inset-0 animate-image" data-hero-frames="">
+              <img
+                alt=""
+                draggable="false"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+                class="absolute top-0 aspect-[557/314] h-full w-auto max-w-none select-none left-[36vw] -translate-x-[61%] sm:left-[30vw] sm:[mask-image:linear-gradient(to_right,#000_78%,transparent)] lg:left-[28vw] lg:[mask-image:linear-gradient(to_right,#000_62%,transparent)]"
+                src="images/hero-frames/head_turn_01.png"
+                style="opacity: 1"
+              /><img
+                alt=""
+                draggable="false"
+                loading="eager"
+                decoding="async"
+                fetchpriority="low"
+                class="absolute top-0 aspect-[557/314] h-full w-auto max-w-none select-none left-[36vw] -translate-x-[61%] sm:left-[30vw] sm:[mask-image:linear-gradient(to_right,#000_78%,transparent)] lg:left-[28vw] lg:[mask-image:linear-gradient(to_right,#000_62%,transparent)]"
+                src="images/hero-frames/head_turn_02.png"
+                style="opacity: 0"
+              /><img
+                alt=""
+                draggable="false"
+                loading="eager"
+                decoding="async"
+                fetchpriority="low"
+                class="absolute top-0 aspect-[557/314] h-full w-auto max-w-none select-none left-[36vw] -translate-x-[61%] sm:left-[30vw] sm:[mask-image:linear-gradient(to_right,#000_78%,transparent)] lg:left-[28vw] lg:[mask-image:linear-gradient(to_right,#000_62%,transparent)]"
+                src="images/hero-frames/head_turn_03.png"
+                style="opacity: 0"
+              /><img
+                alt=""
+                draggable="false"
+                loading="eager"
+                decoding="async"
+                fetchpriority="low"
+                class="absolute top-0 aspect-[557/314] h-full w-auto max-w-none select-none left-[36vw] -translate-x-[61%] sm:left-[30vw] sm:[mask-image:linear-gradient(to_right,#000_78%,transparent)] lg:left-[28vw] lg:[mask-image:linear-gradient(to_right,#000_62%,transparent)]"
+                src="images/hero-frames/head_turn_04.png"
+                style="opacity: 0"
+              /><img
+                alt=""
+                draggable="false"
+                loading="eager"
+                decoding="async"
+                fetchpriority="low"
+                class="absolute top-0 aspect-[557/314] h-full w-auto max-w-none select-none left-[36vw] -translate-x-[61%] sm:left-[30vw] sm:[mask-image:linear-gradient(to_right,#000_78%,transparent)] lg:left-[28vw] lg:[mask-image:linear-gradient(to_right,#000_62%,transparent)]"
+                src="images/hero-frames/head_turn_05.png"
+                style="opacity: 0"
+              /><img
+                alt=""
+                draggable="false"
+                loading="eager"
+                decoding="async"
+                fetchpriority="low"
+                class="absolute top-0 aspect-[557/314] h-full w-auto max-w-none select-none left-[36vw] -translate-x-[61%] sm:left-[30vw] sm:[mask-image:linear-gradient(to_right,#000_78%,transparent)] lg:left-[28vw] lg:[mask-image:linear-gradient(to_right,#000_62%,transparent)]"
+                src="images/hero-frames/head_turn_06.png"
+                style="opacity: 0"
+              /><img
+                alt=""
+                draggable="false"
+                loading="eager"
+                decoding="async"
+                fetchpriority="low"
+                class="absolute top-0 aspect-[557/314] h-full w-auto max-w-none select-none left-[36vw] -translate-x-[61%] sm:left-[30vw] sm:[mask-image:linear-gradient(to_right,#000_78%,transparent)] lg:left-[28vw] lg:[mask-image:linear-gradient(to_right,#000_62%,transparent)]"
+                src="images/hero-frames/head_turn_07.png"
+                style="opacity: 0"
+              /><img
+                alt=""
+                draggable="false"
+                loading="eager"
+                decoding="async"
+                fetchpriority="low"
+                class="absolute top-0 aspect-[557/314] h-full w-auto max-w-none select-none left-[36vw] -translate-x-[61%] sm:left-[30vw] sm:[mask-image:linear-gradient(to_right,#000_78%,transparent)] lg:left-[28vw] lg:[mask-image:linear-gradient(to_right,#000_62%,transparent)]"
+                src="images/hero-frames/head_turn_08.png"
+                style="opacity: 0"
+              /><img
+                alt=""
+                draggable="false"
+                loading="eager"
+                decoding="async"
+                fetchpriority="low"
+                class="absolute top-0 aspect-[557/314] h-full w-auto max-w-none select-none left-[36vw] -translate-x-[61%] sm:left-[30vw] sm:[mask-image:linear-gradient(to_right,#000_78%,transparent)] lg:left-[28vw] lg:[mask-image:linear-gradient(to_right,#000_62%,transparent)]"
+                src="images/hero-frames/head_turn_09.png"
+                style="opacity: 0"
+              />
+            </div>
+            <div data-hero-fallback="" hidden="" class="absolute inset-0 -scale-x-100 [&amp;&gt;div&gt;span]:-scale-x-100">
+              <img
+                src="images/hero.webp"
+                alt=""
+                loading="eager"
+                fetchpriority="high"
+                class="size-full animate-image object-cover object-[65%_center] sm:object-[68%_center] lg:object-[center_48%]"
+              />
+            </div>
+          </div>
+          <div
+            class="absolute inset-0 -z-20 bg-[linear-gradient(270deg,#080808_0%,#080808e8_20%,#08080875_52%,#0808081a_80%),linear-gradient(0deg,#080808_0%,transparent_36%)] lg:bg-[linear-gradient(270deg,#080808_0%,#08080885_31%,transparent_67%),linear-gradient(0deg,#080808e6_0%,transparent_28%)]"
+          ></div>
+          <div
+            aria-hidden="true"
+            class="font-display font-black hero-index pointer-events-none absolute end-[6.5%] bottom-[7%] -z-10 hidden select-none text-[clamp(8rem,19vw,17rem)] leading-none text-transparent lg:block [-webkit-text-stroke:1px_#ffffff40]"
+          >
+            ۰۱
+          </div>
+          <div
+            class="mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-16 relative flex min-h-[680px] flex-col justify-center pt-16 pb-24 lg:min-h-[656px] lg:pt-12 lg:pb-20"
+            style="flex-direction: column"
+          >
+            <div class="animate-reveal">
+              <div class="text-sm font-semibold mb-7 flex items-center gap-3 text-lime">
+                <span class="inline-block size-2 bg-lime" aria-hidden="true"></span> باشگاه تخصصی تمرین
+                <span aria-hidden="true" class="ms-1 h-px w-10 bg-lime/55"></span>
+              </div>
+            </div>
+            <h1 id="hero-title" class="font-display font-black mb-6 max-w-[780px] text-[clamp(2.5rem,6.1vw,5.7rem)] leading-[1.18] lg:mb-7">
+              <span class="block animate-reveal [animation-delay:80ms]">بدنت را بساز؛</span
+              ><span class="block animate-reveal [animation-delay:160ms] text-lime">محدودیت‌ها را بشکن</span>
+            </h1>
+            <p class="max-w-[460px] animate-reveal text-base leading-relaxed text-[#e1e1df] [animation-delay:240ms] sm:text-lg">
+              اینجا فقط تمرین نمی‌کنی؛ نسخه قدرتمندتری از خودت می‌سازی.
+            </p>
+            <div class="mt-8 flex animate-reveal flex-wrap gap-3 [animation-delay:320ms]">
+              <a
+                href="register.html"
+                class="inline-flex min-h-12 items-center justify-center gap-4 border px-5 py-3 text-sm font-bold transition-colors sm:px-6 border-lime bg-lime text-black hover:border-white hover:bg-white"
+                >شروع مسیر من
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                  <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></a
+              ><a
+                href="#the-gym"
+                class="inline-flex min-h-12 items-center justify-center gap-4 border px-5 py-3 text-sm font-bold transition-colors sm:px-6 border-white/35 bg-black/20 text-white hover:border-lime hover:text-lime"
+                >معرفی باشگاه
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" class="shrink-0">
+                  <path d="M10 3v14m-6-6 6 6 6-6" stroke="currentColor" stroke-width="1.6"></path></svg
+              ></a>
+            </div>
+            <div class="absolute inset-x-6 bottom-3 flex items-center justify-between gap-4 sm:inset-x-10 lg:inset-x-16">
+              <a
+                href="#the-gym"
+                class="text-sm font-semibold inline-flex min-h-11 items-center gap-3 text-[#c3c3c1] transition-colors hover:text-lime"
+                ><svg aria-hidden="true" width="15" height="15" viewBox="0 0 20 20" fill="none" class="shrink-0">
+                  <path d="M10 3v14m-6-6 6 6 6-6" stroke="currentColor" stroke-width="1.6"></path>
+                </svg>
+                ادامهٔ صفحه</a
+              >
+              <p class="text-sm font-semibold hidden items-center gap-3 text-[#e0e0dd] sm:flex">
+                <span aria-hidden="true" class="text-lime">+</span> ۰۱ — تمرین
+              </p>
+            </div>
+          </div>
+          <span class="text-sm font-semibold absolute top-[34%] end-4 hidden text-[#dededb] [writing-mode:vertical-lr] xl:block"
+            >تأسیس ۲۰۱۸ میلادی / باشگاه تخصصی تمرین</span
+          >
+        </section>
+        <div class="relative flex h-14 items-center overflow-hidden bg-lime text-black">
+          <p class="sr-only">قدرت / انضباط / پیشرفت</p>
+          <div aria-hidden="true" class="flex w-max shrink-0 animate-marquee" style="animation-play-state: running">
+            <div class="flex shrink-0 items-center">
+              <span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>قدرت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>انضباط</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>پیشرفت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>قدرت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>انضباط</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>پیشرفت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>قدرت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>انضباط</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>پیشرفت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>قدرت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>انضباط</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>پیشرفت</span><span class="text-xl font-bold">/</span></span
+              >
+            </div>
+            <div class="flex shrink-0 items-center">
+              <span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>قدرت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>انضباط</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>پیشرفت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>قدرت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>انضباط</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>پیشرفت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>قدرت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>انضباط</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>پیشرفت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>قدرت</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>انضباط</span><span class="text-xl font-bold">/</span></span
+              ><span class="font-display font-black flex items-center gap-7 px-4 text-[26px] sm:gap-10 sm:px-6"
+                ><span>پیشرفت</span><span class="text-xl font-bold">/</span></span
+              >
+            </div>
+          </div>
+          <button
+            type="button"
+            aria-label="توقف نوار متحرک"
+            class="absolute inset-y-0 end-0 grid w-14 cursor-pointer place-items-center border-s border-black/30 bg-lime hover:bg-white focus-visible:-outline-offset-4 motion-reduce:hidden"
+          >
+            <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18" fill="currentColor">
+              <path d="M5 4h3v12H5zm7 0h3v12h-3z"></path>
+            </svg>
+          </button>
+        </div>
+        <section id="the-gym" class="mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-16 pt-20 pb-20 lg:pb-28" aria-labelledby="gym-title">
+          <div class="grid items-center gap-12 lg:grid-cols-[1.17fr_.83fr] lg:gap-20">
+            <div class="relative">
+              <div class="group aspect-[1.34] overflow-hidden border border-white/15 bg-[#1c1c1c]">
+                <img
+                  alt="ورزشکاری در حال اجرای ددلیفت در سالن تمرین"
+                  loading="lazy"
+                  class="size-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                  src="images/gym.webp"
+                />
+              </div>
+              <span aria-hidden="true" class="absolute -top-2 -start-2 size-7 border-t border-s border-lime"></span
+              ><span aria-hidden="true" class="absolute end-0 bottom-0 size-7 border-e border-b border-lime"></span
+              ><span class="text-sm font-semibold absolute end-4 bottom-4 bg-night px-3 py-2 text-paper">تصویر ۰۱ — سالن تمرین</span>
+            </div>
+            <div>
+              <span class="text-sm font-semibold flex items-center gap-3 text-lime"
+                ><span aria-hidden="true" class="h-px w-6 bg-lime"></span><span>۰۱ / داخل باشگاه</span></span
+              >
+              <h2 id="gym-title" class="font-display font-black text-[clamp(2.35rem,5.15vw,4.75rem)] leading-[1.2] mt-5">
+                اینجا نقطه <span class="text-lime">شروع تغییر است</span>
+              </h2>
+              <p class="mt-6 max-w-[440px] text-base leading-relaxed text-muted sm:text-lg">
+                آیرون دیستریکت باشگاهی است که تمرین را جدی می‌گیرد: سالنی با تجهیزات حرفه‌ای، مربیانی که به فرم حرکتتان دقت می‌کنند و
+                هم‌تمرینی‌هایی که تا آخرین تکرار کنارتان هستند.
+              </p>
+              <p class="mt-4 max-w-[440px] text-base leading-relaxed text-muted">
+                از اولین وزنه تا رکورد شخصی بعدی، در این سالن برای شما جا هست.
+              </p>
+              <a
+                href="about.html"
+                class="text-sm font-semibold mt-5 inline-flex min-h-12 items-center gap-4 border-b border-lime text-paper transition-colors hover:text-lime"
+                >بیشتر درباره باشگاه
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                  <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg
+              ></a>
+            </div>
+          </div>
+        </section>
+        <section id="training" class="border-y border-white/10 bg-[#141414] py-20 lg:py-24" aria-labelledby="training-title">
+          <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-16">
+            <span class="text-sm font-semibold flex items-center gap-3 text-lime"
+              ><span aria-hidden="true" class="h-px w-6 bg-lime"></span><span>۰۲ / برنامه‌های تمرینی</span></span
+            >
+            <div class="mt-5 mb-10 flex flex-wrap items-end justify-between gap-5 lg:mb-12">
+              <h2 id="training-title" class="font-display font-black text-[clamp(2.35rem,5.15vw,4.75rem)] leading-[1.2]">
+                راه خودتان را <span class="text-lime">پیدا کنید.</span>
+              </h2>
+              <p class="max-w-[340px] text-base leading-relaxed text-muted">
+                چهار شیوهٔ تمرین، هرکدام با تمرکزی متفاوت. برنامه‌ای را پیدا کن که با هدفت جور باشد.
+              </p>
+            </div>
+            <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-[1.15fr_.85fr]">
+              <a
+                href="program-muscle.html"
+                class="group relative isolate flex min-h-[320px] flex-col justify-between overflow-hidden border border-white/15 bg-[#202020] p-5 text-start transition-colors hover:border-lime sm:p-6 lg:min-h-[350px]"
+                ><img
+                  alt=""
+                  loading="lazy"
+                  class="absolute inset-0 -z-20 size-full object-cover transition-transform duration-700 group-hover:scale-[1.06] group-focus-visible:scale-[1.06]"
+                  src="images/muscle.webp" />
+                <div class="absolute inset-0 -z-10 bg-[linear-gradient(0deg,#070707_0%,#080808de_28%,#08080810_67%,#0808088c_100%)]"></div>
+                <span class="text-sm font-semibold w-fit border border-white/25 bg-night px-2.5 py-1.5 text-lime">۰۱ / عضله‌سازی</span>
+                <div class="mt-auto pt-12">
+                  <span
+                    ><span class="font-display font-black block text-[clamp(1.45rem,2.55vw,2.55rem)] leading-tight"
+                      >بدنسازی و عضله‌سازی</span
+                    ><span class="mt-2 block text-sm text-[#d5d5d3]">رشد عضله با تمرین هدفمند و پیشرفت تدریجی.</span></span
+                  >
+                </div>
+                <span class="mt-3 flex w-fit items-center gap-2 border-b border-lime pb-1 text-sm font-bold text-lime"
+                  >مشاهده برنامه
+                  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                    <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></span></a
+              ><a
+                href="program-fitness.html"
+                class="group relative isolate flex min-h-[320px] flex-col justify-between overflow-hidden border border-white/15 bg-[#202020] p-5 text-start transition-colors hover:border-lime sm:p-6 lg:min-h-[350px] lg:mt-6"
+                ><img
+                  alt=""
+                  loading="lazy"
+                  class="absolute inset-0 -z-20 size-full object-cover transition-transform duration-700 group-hover:scale-[1.06] group-focus-visible:scale-[1.06]"
+                  src="images/conditioning.webp" />
+                <div class="absolute inset-0 -z-10 bg-[linear-gradient(0deg,#070707_0%,#080808de_28%,#08080810_67%,#0808088c_100%)]"></div>
+                <span class="text-sm font-semibold w-fit border border-white/25 bg-night px-2.5 py-1.5 text-lime">۰۲ / تناسب اندام</span>
+                <div class="mt-auto pt-12">
+                  <span
+                    ><span class="font-display font-black block text-[clamp(1.45rem,2.55vw,2.55rem)] leading-tight"
+                      >چربی‌سوزی و تناسب اندام</span
+                    ><span class="mt-2 block text-sm text-[#d5d5d3]">ترکیبی از تمرین هوازی و مقاومتی متناسب با سطح تو.</span></span
+                  >
+                </div>
+                <span class="mt-3 flex w-fit items-center gap-2 border-b border-lime pb-1 text-sm font-bold text-lime"
+                  >مشاهده برنامه
+                  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                    <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></span></a
+              ><a
+                href="program-strength.html"
+                class="group relative isolate flex min-h-[320px] flex-col justify-between overflow-hidden border border-white/15 bg-[#202020] p-5 text-start transition-colors hover:border-lime sm:p-6 lg:min-h-[350px]"
+                ><img
+                  alt=""
+                  loading="lazy"
+                  class="absolute inset-0 -z-20 size-full object-cover transition-transform duration-700 group-hover:scale-[1.06] group-focus-visible:scale-[1.06]"
+                  src="images/strength.webp" />
+                <div class="absolute inset-0 -z-10 bg-[linear-gradient(0deg,#070707_0%,#080808de_28%,#08080810_67%,#0808088c_100%)]"></div>
+                <span class="text-sm font-semibold w-fit border border-white/25 bg-night px-2.5 py-1.5 text-lime">۰۳ / قدرت</span>
+                <div class="mt-auto pt-12">
+                  <span
+                    ><span class="font-display font-black block text-[clamp(1.45rem,2.55vw,2.55rem)] leading-tight">تمرینات قدرتی</span
+                    ><span class="mt-2 block text-sm text-[#d5d5d3]">تکنیک وزنه‌زدن را یاد بگیر و با برنامه قوی‌تر شو.</span></span
+                  >
+                </div>
+                <span class="mt-3 flex w-fit items-center gap-2 border-b border-lime pb-1 text-sm font-bold text-lime"
+                  >مشاهده برنامه
+                  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                    <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></span></a
+              ><a
+                href="program-performance.html"
+                class="group relative isolate flex min-h-[320px] flex-col justify-between overflow-hidden border border-white/15 bg-[#202020] p-5 text-start transition-colors hover:border-lime sm:p-6 lg:min-h-[350px] lg:mt-6"
+                ><img
+                  alt=""
+                  loading="lazy"
+                  class="absolute inset-0 -z-20 size-full object-cover transition-transform duration-700 group-hover:scale-[1.06] group-focus-visible:scale-[1.06]"
+                  src="images/hybrid.webp" />
+                <div class="absolute inset-0 -z-10 bg-[linear-gradient(0deg,#070707_0%,#080808de_28%,#08080810_67%,#0808088c_100%)]"></div>
+                <span class="text-sm font-semibold w-fit border border-white/25 bg-night px-2.5 py-1.5 text-lime">۰۴ / عملکرد</span>
+                <div class="mt-auto pt-12">
+                  <span
+                    ><span class="font-display font-black block text-[clamp(1.45rem,2.55vw,2.55rem)] leading-tight"
+                      >آمادگی جسمانی و عملکرد ورزشی</span
+                    ><span class="mt-2 block text-sm text-[#d5d5d3]">قدرت، چابکی و استقامت را کنار هم تمرین کن.</span></span
+                  >
+                </div>
+                <span class="mt-3 flex w-fit items-center gap-2 border-b border-lime pb-1 text-sm font-bold text-lime"
+                  >مشاهده برنامه
+                  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                    <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></span
+              ></a>
+            </div>
+          </div>
+        </section>
+        <section id="trainers" class="mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-16 py-20 lg:py-28" aria-labelledby="trainers-title">
+          <span class="text-sm font-semibold flex items-center gap-3 text-lime"
+            ><span aria-hidden="true" class="h-px w-6 bg-lime"></span><span>۰۳ / آشنایی با مربیان</span></span
+          >
+          <div class="mt-5 mb-10 flex flex-wrap items-end justify-between gap-5 lg:mb-12">
+            <h2 id="trainers-title" class="font-display font-black text-[clamp(2.35rem,5.15vw,4.75rem)] leading-[1.2]">
+              در مسیر پیشرفت، <span class="text-lime">تنها نیستی</span>
+            </h2>
+            <p class="max-w-[340px] text-base leading-relaxed text-muted">
+              می‌دانند چه وقت باید فشار تمرین را بیشتر کنید، چه وقت باید آهسته‌تر پیش بروید و در تکرار بعدی چه چیزی را اصلاح کنید.
+            </p>
+          </div>
+          <div class="grid gap-6 sm:grid-cols-3">
+            <a href="coach-arash.html" class="group border-b border-white/20 text-start transition-colors hover:border-lime"
+              ><div class="relative aspect-[1.16] overflow-hidden bg-[#202020]">
+                <img
+                  alt=""
+                  loading="lazy"
+                  class="size-full object-cover object-[center_40%] transition-transform duration-700 group-hover:scale-[1.05]"
+                  src="images/marcus.webp"
+                /><span class="text-sm font-semibold absolute top-4 start-4 bg-night px-2 py-1 text-lime">۰۱</span>
+              </div>
+              <div class="flex items-center justify-between gap-2 py-4">
+                <span
+                  ><span class="font-display font-black block text-[clamp(1.4rem,2.75vw,2.5rem)] leading-tight">آرش نادری</span
+                  ><span class="mt-2 block text-sm text-muted">سرمربی تمرین قدرتی · ۱۰ سال سابقه</span></span
+                ><span
+                  class="grid size-11 shrink-0 place-items-center text-lime transition-colors group-hover:bg-lime group-hover:text-black"
+                  ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                    <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg
+                ></span></div></a
+            ><a href="coach-negar.html" class="group border-b border-white/20 text-start transition-colors hover:border-lime"
+              ><div class="relative aspect-[1.16] overflow-hidden bg-[#202020]">
+                <img
+                  alt=""
+                  loading="lazy"
+                  class="size-full object-cover object-[center_40%] transition-transform duration-700 group-hover:scale-[1.05]"
+                  src="images/elena.webp"
+                /><span class="text-sm font-semibold absolute top-4 start-4 bg-night px-2 py-1 text-lime">۰۲</span>
+              </div>
+              <div class="flex items-center justify-between gap-2 py-4">
+                <span
+                  ><span class="font-display font-black block text-[clamp(1.4rem,2.75vw,2.5rem)] leading-tight">نگار شریفی</span
+                  ><span class="mt-2 block text-sm text-muted">مربی آمادگی جسمانی · ۷ سال سابقه</span></span
+                ><span
+                  class="grid size-11 shrink-0 place-items-center text-lime transition-colors group-hover:bg-lime group-hover:text-black"
+                  ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                    <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg
+                ></span></div></a
+            ><a href="coach-saman.html" class="group border-b border-white/20 text-start transition-colors hover:border-lime"
+              ><div class="relative aspect-[1.16] overflow-hidden bg-[#202020]">
+                <img
+                  alt=""
+                  loading="lazy"
+                  class="size-full object-cover object-[center_40%] transition-transform duration-700 group-hover:scale-[1.05]"
+                  src="images/jordan.webp"
+                /><span class="text-sm font-semibold absolute top-4 start-4 bg-night px-2 py-1 text-lime">۰۳</span>
+              </div>
+              <div class="flex items-center justify-between gap-2 py-4">
+                <span
+                  ><span class="font-display font-black block text-[clamp(1.4rem,2.75vw,2.5rem)] leading-tight">سامان کریمی</span
+                  ><span class="mt-2 block text-sm text-muted">مربی عملکرد ورزشی · ۸ سال سابقه</span></span
+                ><span
+                  class="grid size-11 shrink-0 place-items-center text-lime transition-colors group-hover:bg-lime group-hover:text-black"
+                  ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                    <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg
+                ></span></div
+            ></a>
+          </div>
+        </section>
+        <section class="mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-16 py-16 lg:py-20">
+          <h2>
+            <span class="text-sm font-semibold flex items-center gap-3 text-lime"
+              ><span aria-hidden="true" class="h-px w-6 bg-lime"></span><span>۰۴ / باشگاه به روایت اعداد</span></span
+            >
+          </h2>
+          <dl class="mt-6 grid grid-cols-2 border-y border-white/20 md:grid-cols-4">
+            <div class="flex flex-col gap-3 border-white/20 px-3 py-6 even:border-s md:not-first:border-s lg:px-8">
+              <dt class="text-sm font-semibold order-2 text-muted">عضو باشگاه</dt>
+              <dd class="font-display font-black text-[clamp(1.8rem,5.7vw,5rem)] leading-none text-lime">
+                <bdi dir="ltr" aria-hidden="true" data-value="1200" data-more="true" data-counter="">۱٬۲۰۰+</bdi
+                ><span class="sr-only">بیش از ۱٬۲۰۰</span>
+              </dd>
+            </div>
+            <div class="flex flex-col gap-3 border-white/20 px-3 py-6 even:border-s md:not-first:border-s lg:px-8">
+              <dt class="text-sm font-semibold order-2 text-muted">مربی حرفه‌ای</dt>
+              <dd class="font-display font-black text-[clamp(1.8rem,5.7vw,5rem)] leading-none text-lime">
+                <bdi dir="ltr" aria-hidden="true" data-value="12" data-counter="">۱۲</bdi><span class="sr-only">۱۲</span>
+              </dd>
+            </div>
+            <div class="flex flex-col gap-3 border-white/20 px-3 py-6 even:border-s md:not-first:border-s lg:px-8">
+              <dt class="text-sm font-semibold order-2 text-muted">سال تجربه</dt>
+              <dd class="font-display font-black text-[clamp(1.8rem,5.7vw,5rem)] leading-none text-lime">
+                <bdi dir="ltr" aria-hidden="true" data-value="8" data-counter="">۸</bdi><span class="sr-only">۸</span>
+              </dd>
+            </div>
+            <div class="flex flex-col gap-3 border-white/20 px-3 py-6 even:border-s md:not-first:border-s lg:px-8">
+              <dt class="text-sm font-semibold order-2 text-muted">برنامه تخصصی</dt>
+              <dd class="font-display font-black text-[clamp(1.8rem,5.7vw,5rem)] leading-none text-lime">
+                <bdi dir="ltr" aria-hidden="true" data-value="4" data-counter="">۴</bdi><span class="sr-only">۴</span>
+              </dd>
+            </div>
+          </dl>
+        </section>
+        <section id="membership" class="border-y border-white/10 bg-[#141414] py-20 lg:py-24" aria-labelledby="membership-title">
+          <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-16">
+            <span class="text-sm font-semibold flex items-center gap-3 text-lime"
+              ><span aria-hidden="true" class="h-px w-6 bg-lime"></span><span>۰۵ / عضویت</span></span
+            >
+            <div class="mt-5 mb-10 flex flex-wrap items-end justify-between gap-5 lg:mb-12">
+              <h2 id="membership-title" tabindex="-1" class="font-display font-black text-[clamp(2.35rem,5.15vw,4.75rem)] leading-[1.2]">
+                عضویت به <span class="text-lime">سبک شما.</span>
+              </h2>
+              <p class="max-w-[340px] text-base leading-relaxed text-muted">
+                با توجه به میزان همراهی مربی و نوع برنامه‌ای که می‌خواهید، طرح خودتان را انتخاب کنید. همهٔ طرح‌ها ماهانه‌اند.
+              </p>
+            </div>
+            <div class="grid gap-4 md:grid-cols-3">
+              <article class="flex flex-col border p-6 lg:p-8 border-white/20 bg-night">
+                <div class="mb-6 flex min-h-7 items-center justify-between gap-2">
+                  <span class="text-sm font-semibold text-muted">طرح ۰۱</span>
+                </div>
+                <h3 class="font-display font-black text-3xl lg:text-4xl">عضویت پایه</h3>
+                <p class="mt-2 text-sm text-muted">با برنامهٔ خودت تمرین کن.</p>
+                <p class="mt-7 flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                  <span class="font-display font-black whitespace-nowrap text-[clamp(1.65rem,2.5vw,2.75rem)] leading-tight">۵۹۰٬۰۰۰</span
+                  ><span class="whitespace-nowrap text-sm text-muted">تومان</span>
+                </p>
+                <p class="mt-2 text-sm text-muted">مدت عضویت: یک ماه · تعرفهٔ نمونه</p>
+                <ul class="mt-6 mb-8 flex-1 space-y-3 border-t border-white/15 pt-6 text-sm text-paper">
+                  <li class="flex items-start gap-3"><span class="text-lime" aria-hidden="true">+</span>دسترسی کامل به باشگاه</li>
+                  <li class="flex items-start gap-3"><span class="text-lime" aria-hidden="true">+</span>تمرین آزاد در ساعات کاری</li>
+                  <li class="flex items-start gap-3"><span class="text-lime" aria-hidden="true">+</span>جلسهٔ آشنایی اعضای جدید</li>
+                </ul>
+                <a
+                  href="register.html?plan=base"
+                  aria-label="انتخاب پلن عضویت پایه"
+                  class="inline-flex min-h-12 items-center justify-center gap-4 border px-5 py-3 text-sm font-bold transition-colors sm:px-6 border-white/35 bg-black/20 text-white hover:border-lime hover:text-lime w-full justify-between"
+                  >انتخاب پلن
+                  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                    <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg
+                ></a>
+              </article>
+              <article class="flex flex-col border p-6 lg:p-8 border-lime bg-[#1b2110]">
+                <div class="mb-6 flex min-h-7 items-center justify-between gap-2">
+                  <span class="text-sm font-semibold text-muted">طرح ۰۲</span
+                  ><span class="bg-lime px-2 py-1 text-xs font-bold text-black">پیشنهاد باشگاه</span>
+                </div>
+                <h3 class="font-display font-black text-3xl lg:text-4xl">عضویت حرفه‌ای</h3>
+                <p class="mt-2 text-sm text-muted">با مربی و گروه پیش برو.</p>
+                <p class="mt-7 flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                  <span class="font-display font-black whitespace-nowrap text-[clamp(1.65rem,2.5vw,2.75rem)] leading-tight">۹۹۰٬۰۰۰</span
+                  ><span class="whitespace-nowrap text-sm text-muted">تومان</span>
+                </p>
+                <p class="mt-2 text-sm text-muted">مدت عضویت: یک ماه · تعرفهٔ نمونه</p>
+                <ul class="mt-6 mb-8 flex-1 space-y-3 border-t border-white/15 pt-6 text-sm text-paper">
+                  <li class="flex items-start gap-3"><span class="text-lime" aria-hidden="true">+</span>تمام امکانات عضویت پایه</li>
+                  <li class="flex items-start gap-3"><span class="text-lime" aria-hidden="true">+</span>تمرین گروهی نامحدود</li>
+                  <li class="flex items-start gap-3"><span class="text-lime" aria-hidden="true">+</span>ارزیابی ماهانهٔ پیشرفت</li>
+                </ul>
+                <a
+                  href="register.html?plan=pro"
+                  aria-label="انتخاب پلن عضویت حرفه‌ای"
+                  class="inline-flex min-h-12 items-center justify-center gap-4 border px-5 py-3 text-sm font-bold transition-colors sm:px-6 border-lime bg-lime text-black hover:border-white hover:bg-white w-full justify-between"
+                  >انتخاب پلن
+                  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                    <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg
+                ></a>
+              </article>
+              <article class="flex flex-col border p-6 lg:p-8 border-white/20 bg-night">
+                <div class="mb-6 flex min-h-7 items-center justify-between gap-2">
+                  <span class="text-sm font-semibold text-muted">طرح ۰۳</span>
+                </div>
+                <h3 class="font-display font-black text-3xl lg:text-4xl">عضویت ویژه</h3>
+                <p class="mt-2 text-sm text-muted">زیر نظر مربی اختصاصی تمرین کن.</p>
+                <p class="mt-7 flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                  <span class="font-display font-black whitespace-nowrap text-[clamp(1.65rem,2.5vw,2.75rem)] leading-tight">۱٬۵۹۰٬۰۰۰</span
+                  ><span class="whitespace-nowrap text-sm text-muted">تومان</span>
+                </p>
+                <p class="mt-2 text-sm text-muted">مدت عضویت: یک ماه · تعرفهٔ نمونه</p>
+                <ul class="mt-6 mb-8 flex-1 space-y-3 border-t border-white/15 pt-6 text-sm text-paper">
+                  <li class="flex items-start gap-3"><span class="text-lime" aria-hidden="true">+</span>تمام امکانات عضویت حرفه‌ای</li>
+                  <li class="flex items-start gap-3"><span class="text-lime" aria-hidden="true">+</span>دو جلسهٔ خصوصی در ماه</li>
+                  <li class="flex items-start gap-3"><span class="text-lime" aria-hidden="true">+</span>برنامهٔ تمرینی اختصاصی</li>
+                </ul>
+                <a
+                  href="register.html?plan=elite"
+                  aria-label="انتخاب پلن عضویت ویژه"
+                  class="inline-flex min-h-12 items-center justify-center gap-4 border px-5 py-3 text-sm font-bold transition-colors sm:px-6 border-white/35 bg-black/20 text-white hover:border-lime hover:text-lime w-full justify-between"
+                  >انتخاب پلن
+                  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                    <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg
+                ></a>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section class="mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-16 py-16 lg:py-24">
+          <span class="text-sm font-semibold flex items-center gap-3 text-lime"
+            ><span aria-hidden="true" class="h-px w-6 bg-lime"></span><span>۰۶ / نظرهای نمونهٔ اعضا</span></span
+          >
+          <h2 class="font-display font-black text-[clamp(2.35rem,5.15vw,4.75rem)] leading-[1.2] mt-4">از زبان هم‌تمرینی‌ها</h2>
+          <div class="mt-8 grid gap-4 md:grid-cols-3">
+            <figure class="flex flex-col border border-white/15 bg-[#171717] p-6 lg:p-8">
+              <span aria-hidden="true" class="text-4xl font-black text-lime">«</span>
+              <blockquote class="mb-6 flex-1 text-base leading-relaxed">
+                قبلاً هر جلسه نمی‌دانستم سراغ کدام دستگاه بروم. حالا تمرینم برنامه دارد و بالا رفتن وزنه‌هایم را قدم‌به‌قدم می‌بینم.
+              </blockquote>
+              <figcaption class="border-t border-white/15 pt-4">
+                <p class="font-bold">هانیه الف.</p>
+                <p class="mt-1 text-sm text-muted">عضو بخش بدنسازی</p>
+              </figcaption>
+            </figure>
+            <figure class="flex flex-col border border-white/15 bg-[#171717] p-6 lg:p-8">
+              <span aria-hidden="true" class="text-4xl font-black text-lime">«</span>
+              <blockquote class="mb-6 flex-1 text-base leading-relaxed">
+                اولین بار بود کسی فرم ددلیفتم را دقیق بررسی می‌کرد. حالا با اطمینان بیشتری وزنه می‌زنم و می‌دانم چه زمانی باید شدت تمرین را
+                بالا ببرم.
+              </blockquote>
+              <figcaption class="border-t border-white/15 pt-4">
+                <p class="font-bold">میلاد ر.</p>
+                <p class="mt-1 text-sm text-muted">عضو بخش تمرین قدرتی</p>
+              </figcaption>
+            </figure>
+            <figure class="flex flex-col border border-white/15 bg-[#171717] p-6 lg:p-8">
+              <span aria-hidden="true" class="text-4xl font-black text-lime">«</span>
+              <blockquote class="mb-6 flex-1 text-base leading-relaxed">
+                مربی از همان ابتدا شدت تمرین را با سطح من هماهنگ کرد. کم‌کم توانستم تمرین‌های گروهی را تا آخر همراه بقیه پیش ببرم.
+              </blockquote>
+              <figcaption class="border-t border-white/15 pt-4">
+                <p class="font-bold">سارا م.</p>
+                <p class="mt-1 text-sm text-muted">عضو بخش آمادگی جسمانی</p>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="relative isolate overflow-hidden bg-lime py-16 text-black lg:py-20" aria-labelledby="cta-title">
+          <svg
+            aria-hidden="true"
+            class="pointer-events-none absolute top-0 end-0 -z-10 h-full w-2/3 -scale-x-100 opacity-20"
+            viewBox="0 0 720 280"
+            preserveAspectRatio="xMaxYMid slice"
+            fill="none"
+          >
+            <path d="M370-30h90L325 330h-90L370-30Zm136 0h90L461 330h-90L506-30Zm136 0h90L597 330h-90L642-30Z" stroke="black"></path>
+          </svg>
+          <div
+            class="mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-16 flex flex-col items-start gap-8 lg:flex-row lg:items-center lg:justify-between"
+          >
+            <div>
+              <p class="text-sm font-semibold">اولین تکرار از اینجا شروع می‌شود</p>
+              <h2 id="cta-title" class="font-display font-black text-[clamp(2.35rem,5.15vw,4.75rem)] leading-[1.2] mt-4 max-w-[840px]">
+                قوی‌تر شدن، از یک تصمیم شروع می‌شود.
+              </h2>
+            </div>
+            <a
+              href="register.html"
+              class="inline-flex min-h-12 items-center justify-center gap-4 border px-5 py-3 text-sm font-bold transition-colors sm:px-6 shrink-0 border-black bg-black text-white hover:bg-white hover:text-black"
+              >همین امروز ثبت‌نام کن
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg
+            ></a>
+          </div>
+        </section>
+      </main>
+      <footer class="mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-16">
+        <div class="grid gap-8 py-12 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr] lg:py-14">
+          <div>
+            <a href="index.html" dir="ltr" class="inline-flex min-h-12 w-fit items-center gap-2.5" aria-label="صفحهٔ اصلی آیرون دیستریکت"
+              ><svg aria-hidden="true" viewBox="0 0 41 36" width="38" height="34" class="shrink-0 text-lime">
+                <path fill="currentColor" d="M12 3h8L8 33H0L12 3Zm11 0h8L19 33h-8L23 3Zm11 0h7L29 33h-7L34 3Z"></path></svg
+              ><span lang="en" class="font-brand text-[25px] leading-none uppercase"
+                >Iron<span class="ml-1">District</span><span class="text-lime">.</span></span
+              ></a
+            >
+            <p class="mt-3 text-sm leading-relaxed text-muted">باشگاه مستقل و تخصصی تمرین.<br />تأسیس ۲۰۱۸ میلادی.</p>
+          </div>
+          <nav aria-label="منوی پایین صفحه">
+            <p class="text-sm font-semibold mb-2 text-lime">بخش‌های سایت</p>
+            <div class="grid grid-cols-2">
+              <a href="index.html" class="flex min-h-11 items-center text-sm text-muted hover:text-lime">صفحه اصلی</a
+              ><a href="about.html" class="flex min-h-11 items-center text-sm text-muted hover:text-lime">درباره باشگاه</a
+              ><a href="programs.html" class="flex min-h-11 items-center text-sm text-muted hover:text-lime">برنامه‌های تمرینی</a
+              ><a href="coaches.html" class="flex min-h-11 items-center text-sm text-muted hover:text-lime">مربیان</a
+              ><a href="membership.html" class="flex min-h-11 items-center text-sm text-muted hover:text-lime">تعرفه عضویت</a
+              ><a href="contact.html" class="flex min-h-11 items-center text-sm text-muted hover:text-lime">تماس با ما</a>
+            </div>
+          </nav>
+          <div>
+            <div class="">
+              <p class="text-sm font-semibold mb-2 text-lime">اطلاعات تماس نمونه</p>
+              <address class="mt-3 space-y-2 text-sm leading-relaxed text-muted not-italic">
+                <p>تهران، خیابان مطهری، خیابان میرزای شیرازی، پلاک ۲۴</p>
+                <p>تلفن نمونه: <bdi dir="ltr">۰۲۱ ۵۵۵۵ ۰۱۲۰</bdi></p>
+              </address>
+            </div>
+            <nav aria-label="پیوند شبکه‌های اجتماعی">
+              <div class="mt-3 flex flex-wrap gap-x-5">
+                <a
+                  href="https://www.instagram.com/explore/tags/strengthtraining/"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="flex min-h-11 items-center gap-1 text-sm text-muted hover:text-lime"
+                  >اینستاگرام
+                  <svg aria-hidden="true" width="15" height="15" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                    <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg></a
+                ><a
+                  href="https://www.youtube.com/results?search_query=strength+training"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="flex min-h-11 items-center gap-1 text-sm text-muted hover:text-lime"
+                  >یوتیوب
+                  <svg aria-hidden="true" width="15" height="15" viewBox="0 0 20 20" fill="none" class="shrink-0 rtl:-scale-x-100">
+                    <path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.6"></path></svg
+                ></a>
+              </div>
+            </nav>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-x-4 border-t border-white/15 py-3">
+          <p class="text-sm text-muted">© ۲٬۰۲۶ آیرون دیستریکت؛ همهٔ حقوق محفوظ است.</p>
+          <a href="#top" class="text-sm font-semibold inline-flex min-h-11 items-center gap-3 text-paper hover:text-lime"
+            >بازگشت به بالا
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" class="shrink-0">
+              <path d="M10 17V3m-6 6 6-6 6 6" stroke="currentColor" stroke-width="1.6"></path></svg
+          ></a>
+        </div>
+      </footer>
+    </div>
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
